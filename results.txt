@@ -1,0 +1,34 @@
+Embedding model: models/gemini-embedding-001
+Total chunks: 6
+Embedding dimension: 3072
+Vector database created.
+
+==================================================
+Question: What is the price of the Nordic Sofa?
+
+[TOOL] Product Lookup
+
+Answer: The price of the Nordic Sofa is 1500 SAR.
+
+==================================================
+Question: What is the furniture return policy?
+
+[TOOL] RAG Search
+
+Answer: Customers can return unused furniture within 14 days of delivery.
+
+==================================================
+Question: What is the warranty period?
+
+[TOOL] RAG Search
+
+Answer: I am sorry, but the warranty period information is unavailable.
+
+==================================================
+Question: What is the price of the Office Chair and how long does delivery take?
+
+[TOOL] Product Lookup
+
+[TOOL] RAG Search
+
+Answer: The price of the Office Chair is 450 SAR. Standard delivery takes between 3 and 5 business days.
